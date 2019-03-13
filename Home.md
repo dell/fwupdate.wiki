@@ -1,1 +1,1 @@
-TEST WİKİ
+[Google](http://example.com)
